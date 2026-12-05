@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Discover interesting places, attractions, and landmarks in Harare, Zimbabwe.">
+    <meta name="author" content="Gerald Mango">
+
+    <meta property="og:title"
+          content="Discover | City Chamber of Commerce">
+    <meta property="og:description"
+          content="Explore interesting places in Harare, Zimbabwe.">
+    <meta property="og:image" content="images/chamber-og.webp">
+    <meta property="og:url" content="discover.html">
+
+    <title>Discover | City Chamber of Commerce</title>
+
+    <link rel="icon" href="images/business4.jpg">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/discover.css">
+
+    <script type="module" src="scripts/discover.js"></script>
+    <script src="scripts/navigation.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>City Chamber of Commerce</h1>
+
+    <button id="menuBtn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="navMenu">
+        ☰
+    </button>
+
+    <nav id="navMenu" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="directory.html">Directory</a>
+        <a href="join.html">Join</a>
+        <a href="contact.html">Contact</a>
+        <a href="discover.html" class="active"
+           aria-current="page">Discover</a>
+    </nav>
+</header>
+
+<main class="discover-main">
+
+    <section class="discover-intro">
+        <h2>Discover Harare</h2>
+
+        <p>
+            Explore the beautiful attractions, landmarks,
+            cultural destinations, and interesting places
+            around Harare, Zimbabwe.
+        </p>
+    </section>
+
+    <section class="visit-message">
+        <p id="visitMessage">
+            Welcome! Let us know if you have any questions.
+        </p>
+    </section>
+
+    <section class="discover-section">
+        <h2>Places of Interest</h2>
+
+        <div id="discoverContainer" class="discover-grid">
+            <p>Loading places of interest...</p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        Contact: geraldmango3@gmail.com |
+        +263 71 775 4891
+    </p>
+
+    <p>
+        © <span id="year"></span> City Chamber |
+        Gerald Mango | wdd 231
+    </p>
+
+    <p>
+        Last Modified:
+        <span id="lastModified"></span>
+    </p>
+</footer>
+
+</body>
+</html>

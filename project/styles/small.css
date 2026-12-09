@@ -516,3 +516,10 @@ legend { color: var(--deep-rose); font-weight: 800; padding-inline: .4rem; }
     scroll-behavior: auto !important;
   }
 }
+.modal:not([open]) {
+  display: none;
+}
+
+.modal[open] {
+  display: grid;
+}

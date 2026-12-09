@@ -5,12 +5,12 @@
 
 /* 1. Color scheme */
 :root {
-    --primary-color: #6D3B63;
-    --accent-color: #E9C6D8;
-    --background-color: #FFF9FC;
-    --text-color: #333333;
+    --primary-color: #6F3F4B;
+    --accent-color: #EAD0D0;
+    --background-color: #FFFAF6;
+    --text-color: #3D3030;
     --white-color: #FFFFFF;
-    --border-color: #C9B7C5;
+    --border-color: #E4CECA;
 }
 
 /* 2. Global styles */
@@ -129,19 +129,23 @@ main {
 }
 
 .plum {
-    background: #6D3B63;
+    background: #6F3F4B;
 }
 
 .blush {
-    background: #E9C6D8;
+    background: #EAD0D0;
 }
 
 .cream {
-    background: #FFF9FC;
+    background: #FFFAF6;
 }
 
 .charcoal {
-    background: #333333;
+    background: #3D3030;
+}
+
+.gold {
+    background: #8A6338;
 }
 
 /* 8. Typography examples */

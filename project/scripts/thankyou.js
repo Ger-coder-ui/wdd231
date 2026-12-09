@@ -8,6 +8,7 @@ const fields = [
   ["Email", "email"],
   ["Phone", "phone"],
   ["Event", "eventType"],
+  ["Experience", "experienceName"],
   ["Contact method", "contactMethod"],
   ["Preferred date", "date"],
   ["Guests", "guests"],
@@ -15,31 +16,32 @@ const fields = [
   ["Updates requested", "updates"]
 ];
 
-const escapeHtml = value => String(value)
-  .replaceAll("&", "&amp;")
-  .replaceAll("<", "&lt;")
-  .replaceAll(">", "&gt;")
-  .replaceAll('"', "&quot;")
-  .replaceAll("'", "&#039;");
-
 const submittedFields = fields
   .map(([label, key]) => [label, params.get(key)])
   .filter(([, value]) => value);
 
-if (submittedFields.length) {
-  summary.innerHTML = submittedFields.map(([label, value]) => `
-    <div>
-      <dt>${escapeHtml(label)}</dt>
-      <dd>${escapeHtml(value)}</dd>
-    </div>
-  `).join("");
-} else {
-  summary.innerHTML = `
-    <div>
-      <dt>No enquiry details found</dt>
-      <dd>Please return to the booking page and submit the form.</dd>
-    </div>
-  `;
+if (summary) {
+  if (submittedFields.length) {
+    const fragment = document.createDocumentFragment();
+    submittedFields.forEach(([label, value]) => {
+      const row = document.createElement("div");
+      const term = document.createElement("dt");
+      const definition = document.createElement("dd");
+      term.textContent = label;
+      definition.textContent = value;
+      row.append(term, definition);
+      fragment.append(row);
+    });
+    summary.replaceChildren(fragment);
+  } else {
+    const row = document.createElement("div");
+    const term = document.createElement("dt");
+    const definition = document.createElement("dd");
+    term.textContent = "No enquiry details found";
+    definition.textContent = "Please return to the booking page and submit the form.";
+    row.append(term, definition);
+    summary.replaceChildren(row);
+  }
 }
 
 setupNavigation();

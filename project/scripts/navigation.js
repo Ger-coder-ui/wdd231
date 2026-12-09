@@ -24,7 +24,8 @@ export function setupNavigation() {
     const page = link.dataset.page;
     const matches = (page === "index" && currentPage === "index.html") ||
                     (page === "services" && currentPage === "services.html") ||
-                    (page === "contact" && currentPage === "contact.html");
+                    (page === "contact" && currentPage === "contact.html") ||
+                    (page === "attributions" && currentPage === "attributions.html");
     if (matches) {
       link.classList.add("active");
       link.setAttribute("aria-current", "page");

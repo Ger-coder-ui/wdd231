@@ -26,6 +26,7 @@
         <a href="#site-name">Site Name</a>
         <a href="#purpose">Purpose</a>
         <a href="#scenarios">Scenarios</a>
+        <a href="#functionality">Functionality</a>
         <a href="#colors">Color Schema</a>
         <a href="#typography">Typography</a>
         <a href="#wireframe">Wireframes</a>
@@ -58,10 +59,10 @@
                 The website will provide a professional online presence
                 for Heavenly Moments, an events business based in
                 Bulawayo, Zimbabwe. It will introduce the business and
-                its story, explain its event planning, décor, picnic and
-                catering services, present Bronze, Silver and Gold picnic
-                packages, and display a gallery of setups and food
-                presentations.
+                its services and experience categories, present the
+                experience names, descriptions, prices and typical
+                durations loaded from a local JSON file, and display a
+                gallery of picnic, décor, gift and catering photographs.
             </p>
 
             <p>
@@ -71,8 +72,14 @@
             </p>
         </section>
 
+
+        <section id="functionality" class="plan-section">
+            <h2>3. Website Functionality</h2>
+            <p>The home page presents the business and a selection of featured experiences. The Services &amp; Gallery page loads 15 experience records from <code>data/experiences.json</code>, lets visitors filter by category, and opens details in a native dialog. The enquiry form sends visitors to a confirmation page. JavaScript modules provide responsive navigation, local storage, form query-parameter handling and dynamic content.</p>
+        </section>
+
         <section id="scenarios" class="plan-section">
-            <h2>3. Visitor Scenarios</h2>
+            <h2>4. Visitor Scenarios</h2>
 
             <p>
                 These questions represent information potential customers
@@ -81,8 +88,8 @@
 
             <ul>
                 <li>
-                    What picnic packages are available, and what is
-                    included in the Bronze, Silver and Gold options?
+                    What picnic, décor, catering, gift hamper and small-event
+                    experiences are available, and what do they cost?
                 </li>
 
                 <li>
@@ -103,12 +110,13 @@
         </section>
 
         <section id="colors" class="plan-section">
-            <h2>4. Color Schema</h2>
+            <h2>5. Color Schema</h2>
 
             <p>
-                The palette combines a rich plum color with soft blush
-                pink and light neutral backgrounds to create an elegant,
-                welcoming event-planning brand.
+                The implemented palette uses deep rose, blush, warm cream,
+                muted brown and a darker gold accent to create an elegant,
+                welcoming event-planning brand. The values below match
+                the CSS variables in styles/small.css.
             </p>
 
             <div class="color-list">
@@ -117,11 +125,10 @@
                           aria-hidden="true"></span>
 
                     <div>
-                        <h3>Deep Plum — #6D3B63</h3>
+                        <h3>Deep Rose — #6F3F4B</h3>
                         <p>
-                            Used for the main header, section headings,
-                            navigation and footer backgrounds, and
-                            primary buttons.
+                            Used for headings, navigation, buttons and
+                            active interface elements.
                         </p>
                     </div>
                 </div>
@@ -131,10 +138,10 @@
                           aria-hidden="true"></span>
 
                     <div>
-                        <h3>Blush Pink — #E9C6D8</h3>
+                        <h3>Blush — #EAD0D0</h3>
                         <p>
-                            Used for accents, highlighted areas,
-                            decorative borders, and hover states.
+                            Used for highlighted cards, decorative
+                            accents and hover states.
                         </p>
                     </div>
                 </div>
@@ -144,11 +151,20 @@
                           aria-hidden="true"></span>
 
                     <div>
-                        <h3>Soft Cream — #FFF9FC</h3>
+                        <h3>Warm Cream — #FFFAF6</h3>
                         <p>
-                            Used as the main page background to keep
-                            the design light and readable.
+                            Used as the main page background and to
+                            keep the design light and readable.
                         </p>
+                    </div>
+                </div>
+
+                <div class="color-item">
+                    <span class="swatch gold"
+                          aria-hidden="true"></span>
+                    <div>
+                        <h3>Accessible Gold — #8A6338</h3>
+                        <p>Used for price labels, small accents and highlighted text where stronger contrast is needed.</p>
                     </div>
                 </div>
 
@@ -157,10 +173,10 @@
                           aria-hidden="true"></span>
 
                     <div>
-                        <h3>Charcoal — #333333</h3>
+                        <h3>Warm Brown — #3D3030</h3>
                         <p>
-                            Used for body text to provide strong
-                            contrast against light backgrounds.
+                            Used for body text against the light
+                            background.
                         </p>
                     </div>
                 </div>
@@ -168,7 +184,7 @@
         </section>
 
         <section id="typography" class="plan-section">
-            <h2>5. Typography</h2>
+            <h2>6. Typography</h2>
 
             <div class="type-sample">
                 <h3 class="sample-heading">
@@ -196,7 +212,7 @@
         </section>
 
         <section id="wireframe" class="plan-section">
-            <h2>6. Home Page Wireframes</h2>
+            <h2>7. Home Page Wireframes</h2>
 
             <p>
                 The sketches below show a proposed home-page structure
@@ -239,9 +255,11 @@
                         </div>
 
                         <div class="block">
-                            PICNIC PACKAGES
+                            FEATURED EXPERIENCES
                             <br>
-                            Bronze · Silver · Gold
+                            EXPERIENCE CATEGORIES
+                            <br>
+                            Picnic · Décor · Gifts · Catering
                         </div>
 
                         <div class="block">
@@ -265,12 +283,12 @@
 
                     <div class="wireframe desktop-wireframe"
                          role="img"
-                         aria-label="Desktop wireframe showing horizontal navigation, wide hero, service columns, package columns, gallery, contact form and footer">
+                         aria-label="Desktop wireframe showing horizontal navigation, hero, service categories, featured experiences, gallery, contact form and footer">
 
                         <div class="header">
                             LOGO / SITE NAME
                             <span>
-                                Home | About | Services | Gallery | Contact
+                                Home | Services &amp; Gallery | Book Us
                             </span>
                         </div>
 
@@ -281,7 +299,7 @@
                         </div>
 
                         <div class="block">
-                            INTRODUCTION / ABOUT HEAVENLY MOMENTS
+                            INTRODUCTION / WHAT WE OFFER
                         </div>
 
                         <div class="columns">
@@ -291,9 +309,9 @@
                         </div>
 
                         <div class="columns">
-                            <div class="block">BRONZE</div>
-                            <div class="block">SILVER</div>
-                            <div class="block">GOLD</div>
+                            <div class="block">PICNIC &amp; DÉCOR</div>
+                            <div class="block">GIFTS &amp; CATERING</div>
+                            <div class="block">SMALL EVENTS</div>
                         </div>
 
                         <div class="block">
@@ -311,7 +329,7 @@
                         </div>
 
                         <div class="footer">
-                            FOOTER / SOCIAL LINKS / ATTRIBUTIONS
+                            FOOTER / CONTACT / SOCIAL / ATTRIBUTIONS
                         </div>
                     </div>
                 </div>

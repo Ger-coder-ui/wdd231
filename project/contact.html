@@ -17,8 +17,8 @@
 
   <meta property="og:title" content="Book Heavenly Moments">
   <meta property="og:description" content="Send an enquiry for your next celebration in Bulawayo.">
-  <meta property="og:image" content="images/heavenly-flyer-1.jpeg">
-  <meta property="og:url" content="contact.html">
+  <!-- Add the absolute published image URL to og:image after deployment. -->
+  <!-- Add the absolute published page URL to og:url after deployment. -->
   <script type="module" src="scripts/contact.js"></script>
 </head>
 <body>
@@ -53,8 +53,9 @@
   <section class="section">
     <div class="container form-layout">
       <form class="form-card" action="thankyou.html" method="get">
+        <input type="hidden" id="experienceName" name="experienceName">
         <h2>Booking & enquiry form</h2>
-        <p class="required-note">Fields marked with * are required.</p>
+        <p class="required-note">Fields marked with * are required. This coursework form uses GET to demonstrate URL parameters; do not enter sensitive personal information.</p>
 
         <label for="name">Full name *
           <input id="name" name="name" type="text" autocomplete="name" required>
@@ -71,15 +72,15 @@
         <label for="eventType">What are you planning? *
           <select id="eventType" name="eventType" required>
             <option value="">Select an option</option>
-            <option>Picnic</option>
-            <option>Birthday</option>
-            <option>Proposal</option>
-            <option>Anniversary</option>
-            <option>Small event</option>
-            <option>Hotel/room décor</option>
-            <option>Catering</option>
-            <option>Gift hamper</option>
-            <option>Custom event</option>
+            <option value="Picnic">Picnic</option>
+            <option value="Birthday">Birthday</option>
+            <option value="Proposal">Proposal</option>
+            <option value="Anniversary">Anniversary</option>
+            <option value="Small event">Small event</option>
+            <option value="Hotel/room décor">Hotel/room décor</option>
+            <option value="Catering">Catering</option>
+            <option value="Gift hamper">Gift hamper</option>
+            <option value="Custom event">Custom event</option>
           </select>
         </label>
 
@@ -117,8 +118,7 @@
           <li><strong>Location:</strong> Bulawayo, Zimbabwe</li>
           <li><strong>Phone:</strong> <a href="tel:+263788224934">0788 224 934</a></li>
           <li><strong>Email:</strong> <a href="mailto:heavenlymoments7@gmail.com">heavenlymoments7@gmail.com</a></li>
-          <li><strong>Instagram:</strong> <a href="https://www.instagram.com/" target="_blank" rel="noopener">@heavenly_moments</a></li>
-          <li><strong>Facebook:</strong> <a href="https://www.facebook.com/" target="_blank" rel="noopener">Heavenly Moments</a></li>
+          <li><strong>Instagram:</strong> <a href="https://www.instagram.com/heavenly_moments/" target="_blank" rel="noopener noreferrer">@heavenly_moments</a></li>
         </ul>
         <div class="notice">
           <strong>Planning tip:</strong> For larger events, contact us early so we have enough time to plan the décor, food and personalised details.
@@ -141,14 +141,14 @@
     <section>
       <h3>Follow us</h3>
       <div class="social-links">
-        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
-        <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+        <a href="https://www.instagram.com/heavenly_moments/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram · @heavenly_moments</a>
       </div>
     </section>
   </div>
   <div class="container footer-bottom">
     <p>&copy; <span id="currentYear"></span> Heavenly Moments. All rights reserved.</p>
     <p>Last modified: <span id="lastModified"></span></p>
+    <p><a href="attributions.html">Image & content attributions</a></p>
   </div>
 </footer>
 
